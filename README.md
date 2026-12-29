@@ -1,21 +1,55 @@
-# 💫 About Me:
-Hey there! 👋<br>I'm Mulki Aziz, someone who loves creating, exploring, and making things happen.<br><br>💻 Experienced in Backend Development Always looking for new ideas & collaborations!<br><br>📬 Let’s connect:<br>📷 Instagram: @mulkiazz<br><br>"Keep it simple, make it fun!"
+<div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=200&section=header&text=Mulki%20Aziz&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Backend%20Developer%20%7C%20Java%20%26%20Spring%20Boot&descAlignY=58&descSize=18" width="100%" alt="Mulki Aziz, Backend Developer" />
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/mulkiazz) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mulkiaziz406@gmail.com) 
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&pause=1200&color=3B82F6&center=true&vCenter=true&width=520&lines=Building+clean+and+reliable+REST+APIs;Currently+exploring+Go;Keep+it+simple%2C+make+it+fun" alt="Typing introduction" />
 
-# 💻 Tech Stack:
-![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Apache Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=Apache%20Maven&logoColor=white) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=for-the-badge&logo=apache-tomcat&logoColor=black) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Mulki7&theme=blue_navy&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Mulki7&theme=blue_navy&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Mulki7&theme=blue_navy&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<br/>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+[![Instagram](https://img.shields.io/badge/Instagram-@mulkiazz-0f172a?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/mulkiazz)
+[![Email](https://img.shields.io/badge/Email-Say_hello-2563eb?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mulkiaziz406@gmail.com)
 
----
-[![](https://visitcount.itsvg.in/api?id=Mulki7&icon=0&color=0)](https://visitcount.itsvg.in)
+</div>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## About me
+
+Hey there 👋 I'm Mulki, a backend developer from Bogor, Indonesia, who loves creating, exploring, and making things happen.
+
+- 💼 Backend Developer Intern at PT. CMS Maju Sejahtera (2025), working on REST API modules
+- 🎓 Informatics Engineering at Universitas Binaniaga Indonesia
+- 🌱 Learning Go by building real projects
+- 🤝 Always open to new ideas and collaborations
+
+## Featured work
+
+| Project | What it does | Built with |
+| :-- | :-- | :-- |
+| **Rafting Booking System** | Booking platform and company profile site, being rebuilt from Laravel | Go, Fiber, PostgreSQL |
+| **Eggshell Crack Classification** | Thesis project that detects cracked eggs, about 92% accuracy | MobileNetV2, Flutter, Streamlit |
+
+## Tech stack
+
+**Backend**
+
+<img src="https://skillicons.dev/icons?i=java,spring,go,nodejs,express,laravel,maven" alt="Java, Spring, Go, Node.js, Express, Laravel, Maven" />
+
+**Frontend and mobile**
+
+<img src="https://skillicons.dev/icons?i=js,react,nextjs,dart,flutter" alt="JavaScript, React, Next.js, Dart, Flutter" />
+
+**Database and tools**
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,firebase,git,github,postman" alt="PostgreSQL, MySQL, Firebase, Git, GitHub, Postman" />
+
+## GitHub activity
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Mulki7&theme=tokyonight&hide_border=true&show_icons=true" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mulki7&theme=tokyonight&hide_border=true&layout=compact" alt="Top languages" />
+
+<img src="https://nirzak-streak-stats.vercel.app/?user=Mulki7&theme=tokyonight&hide_border=true" alt="Contribution streak" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=100&section=footer" width="100%" alt="" />
+
+</div>
