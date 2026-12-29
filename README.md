@@ -1,80 +1,119 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1D3557,100:F77F00&height=180&section=header&text=Mulki%20Aziz&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Junior%20Backend%20Developer%20%7C%20Bogor%2C%20Indonesia&descAlignY=58&descSize=16" width="100%" />
+<img src="./assets/header.svg" width="100%" alt="Mulki Aziz — Junior Backend Developer" />
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=F77F00&center=true&vCenter=true&width=520&lines=Building+REST+APIs+with+Spring+Boot;Java+%C2%B7+PostgreSQL+%C2%B7+JWT+%C2%B7+RBAC;Keep+it+simple%2C+make+it+fun" alt="Typing SVG" /></a>
+<br/><br/>
+
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2600&pause=900&color=F77F00&center=true&vCenter=true&width=640&lines=I+build+REST+APIs+that+just+work;Spring+Boot+%C2%B7+PostgreSQL+%C2%B7+JWT+%C2%B7+RBAC;17%2B+API+modules+shipped+in+production;Keep+it+simple%2C+make+it+fun" alt="Typing SVG" /></a>
 
 <br/>
 
 <a href="mailto:mulkiaziz0703@gmail.com"><img src="https://img.shields.io/badge/Email-mulkiaziz0703%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <a href="https://instagram.com/mulkiazz"><img src="https://img.shields.io/badge/Instagram-%40mulkiazz-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-<img src="https://img.shields.io/badge/Open%20to-Junior%20Backend%20Roles-2ea44f?style=for-the-badge" />
+<img src="https://img.shields.io/badge/%F0%9F%9F%A2%20Open%20to-Junior%20Backend%20Roles-2ea44f?style=for-the-badge" />
+<img src="https://komarev.com/ghpvc/?username=Mulki7&style=for-the-badge&color=F77F00&label=Profile+views" />
 
 </div>
 
 ---
 
-### About me
+## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28" /> About me
 
-Backend developer from Bogor, Indonesia. Informatics Engineering graduate (GPA 3.45) with 7 months of internship experience building **17+ REST API modules** for an internal branch-audit system, covering authentication, role-based access, and database design.
+```java
+public class MulkiAziz extends BackendDeveloper {
 
-I like building systems that are simple to use and honest about what they do. Currently open to **Junior Backend / Software Developer** roles in Bogor, Jakarta, and remote across Indonesia.
+    String location   = "Bogor, Indonesia";
+    String education  = "Informatics Engineering, GPA 3.45";
+    String experience = "7 months internship, 17+ REST API modules shipped";
+    String[] core     = {"Java", "Spring Boot", "PostgreSQL", "JWT", "RBAC"};
+    String[] also     = {"React", "Next.js", "Express.js", "Laravel", "Flutter", "Go"};
+    String motto      = "Keep it simple, make it fun.";
 
-- 🔭 Building production-style APIs with **Java Spring Boot + PostgreSQL**
-- 🌱 Exploring AI-assisted workflows and content automation
-- 📱 Also building with React/Next.js, Express.js, Laravel, and Flutter
-- 💬 Ask me about REST API design, JWT auth, and RBAC
+    boolean openToWork() { return true; } // Bogor · Jakarta · Remote ID
+}
+```
 
----
-
-### What I build
-
-| Project | What it is | Stack |
-|---|---|---|
-| **Branch Audit System** | Internal audit system for retail branches, 17+ API modules | Spring Boot, PostgreSQL, Spring Security, JWT |
-| **Egg Crack Detection** | CNN image classification for cracked-egg detection | Python, TensorFlow, Flutter |
-| **Buku Toko** | Offline-first rental-shop record keeping app | Expo, React Native, SQLite |
-| **Rafting Booking** | Booking flow for rafting trips | Laravel, MySQL |
+Backend developer who built an **internal branch-audit system** during internship: authentication, role-based access control, and database design across 17+ API modules. I like systems that are simple to use and honest about what they do.
 
 ---
 
-### Tech stack
+## 🚀 Featured projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🏢 Branch Audit System</h3>
+      <p>Internal audit platform for retail branches. 17+ REST API modules with Spring Security, JWT auth, and RBAC.</p>
+      <p><img src="https://skillicons.dev/icons?i=java,spring,postgres&theme=dark" height="36" /></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🥚 Egg Crack Detection</h3>
+      <p>CNN image classification that detects cracked eggs, paired with a mobile client.</p>
+      <p><img src="https://skillicons.dev/icons?i=python,tensorflow,flutter,dart&theme=dark" height="36" /></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📒 Buku Toko</h3>
+      <p>Offline-first record keeping for a rental shop: bills, loans, history, Excel export, manual backup.</p>
+      <p><img src="https://skillicons.dev/icons?i=react,typescript,sqlite&theme=dark" height="36" /></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🌊 Rafting Booking</h3>
+      <p>Booking flow for rafting trips, from schedule picking to checkout.</p>
+      <p><img src="https://skillicons.dev/icons?i=laravel,php,mysql&theme=dark" height="36" /></p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🛠️ Tech stack
+
+<div align="center">
 
 **Backend**
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+<img src="https://skillicons.dev/icons?i=java,spring,postgres,mysql,nodejs,express,go,laravel,php&theme=dark" />
 
 **Frontend & Mobile**
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+<img src="https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,flutter,dart,tailwind&theme=dark" />
 
-**Tools**
+**Tools & Platforms**
 
-![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+<img src="https://skillicons.dev/icons?i=git,github,postman,maven,firebase,vscode,linux&theme=dark" />
+
+</div>
 
 ---
 
-### GitHub stats
+## 📊 GitHub in numbers
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Mulki7&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mulki7&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" height="165" />
+<img src="https://github-readme-stats.vercel.app/api?username=Mulki7&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=F77F00&icon_color=F77F00&ring_color=F77F00" height="170" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Mulki7&theme=tokyonight&hide_border=true&background=0d1117&ring=F77F00&fire=F77F00&currStreakLabel=F77F00" height="170" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mulki7&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=F77F00" height="150" />
+
+<img src="https://github-profile-trophy.vercel.app/?username=Mulki7&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=8" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Mulki7&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=F77F00&line=F77F00&point=ffffff&area=true" width="100%" />
+
+</div>
+
+---
+
+## 🐍 Contribution snake
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mulki7/Mulki7/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mulki7/Mulki7/output/github-contribution-grid-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/Mulki7/Mulki7/output/github-contribution-grid-snake.svg" />
+</picture>
 
 </div>
 
@@ -82,6 +121,8 @@ I like building systems that are simple to use and honest about what they do. Cu
 
 <div align="center">
 
-*"Keep it simple, make it fun."*
+### *"Keep it simple, make it fun."*
+
+**Mulki Aziz** · Junior Backend Developer · Bogor, Indonesia
 
 </div>
